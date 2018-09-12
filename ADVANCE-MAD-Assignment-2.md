@@ -17,3 +17,27 @@ Gautham Bekal
 Narahari Battala
 
 **Important Links:**
+Mobile App Screencast : [Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Screencast/mobileapp_screencast.mov)
+
+Web Api code : [Link](https://github.com/lee0392/MAD_Assignment1/tree/master/WebAPI/LaravelVersion/eb-laravel)
+
+Web Portal code : [Link]()
+
+Mobile App code : [Link](https://github.com/lee0392/MAD_Assignment1) 
+
+Postman Collection :[Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Advanced%20MAD%20Assignment1.postman_collection.json)
+
+**Screenshots:**
+
+### Survey Page
+
+[[images/Simulator Screen Shot - iPhone 8 Plus - 2018-08-29 at 11.01.54.png]]
+
+### Survey Response 1
+
+[[images/Simulator Screen Shot - iPhone 8 Plus - 2018-08-29 at 11.09.08.png]]
+
+### Survey Response 2
+
+[[images/Simulator Screen Shot - iPhone 8 Plus - 2018-08-29 at 11.34.47.png]]
+
