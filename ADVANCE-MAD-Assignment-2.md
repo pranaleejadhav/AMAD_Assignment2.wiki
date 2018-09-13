@@ -25,7 +25,7 @@ Narahari Battala
   * Admin see the responses of patient and score them using Survey scoring scale.
 
 **Important Links:**
-Mobile App Screencast : [Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Screencast/mobileapp_screencast.mov)
+Mobile App Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov)
 
 Web Api code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_HospitalSurveyV3)
 
