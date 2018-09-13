@@ -5,7 +5,7 @@ API Description:
 This API logs the admin to the system.
 Admin Login:
 /admin
-Method:post()
+Method:post()# 
 Body:
 No JWT needed
 {
@@ -111,3 +111,4 @@ JWT needed:
 Header:
 Key: Authorization
 Value: Bearer jwt Token
+## 
