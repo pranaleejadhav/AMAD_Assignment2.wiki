@@ -27,13 +27,13 @@ Narahari Battala
 **Important Links:**
 Mobile App Screencast : [Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Screencast/mobileapp_screencast.mov)
 
-Web Api code : [Link](https://github.com/lee0392/MAD_Assignment1/tree/master/WebAPI/LaravelVersion/eb-laravel)
+Web Api code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_HospitalSurveyV3)
 
-Web Portal code : [Link]()
+Web Portal code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/Admin%20Web%20Part)
 
-Mobile App code : [Link](https://github.com/lee0392/MAD_Assignment1) 
+Mobile App code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_Assignment2) 
 
-Postman Collection :[Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Advanced%20MAD%20Assignment1.postman_collection.json)
+Postman Collection :[Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Advaced%20MAD%20HospitalSurveyApp.postman_collection.json)
 
 
 
