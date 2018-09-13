@@ -16,6 +16,14 @@ Gautham Bekal
 
 Narahari Battala
 
+## Website:
+
+  * All the admin functionalities are present in website
+  * Admin use this website to Register a patient.
+  * Admin can see the patients list and also can print the list of patients.
+  * Admin can see the responses of patients and can print them.
+  * Admin see the responses of patient and score them using Survey scoring scale.
+
 **Important Links:**
 Mobile App Screencast : [Link](https://github.com/lee0392/MAD_Assignment1/blob/master/Screencast/mobileapp_screencast.mov)
 
