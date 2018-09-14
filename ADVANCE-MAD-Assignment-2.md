@@ -27,6 +27,8 @@ Narahari Battala
 **Important Links:**
 Mobile App Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov)
 
+[Web Application Screencast](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov)
+
 Web Api code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_HospitalSurveyV3)
 
 Web Portal code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/Admin%20Web%20Part)
