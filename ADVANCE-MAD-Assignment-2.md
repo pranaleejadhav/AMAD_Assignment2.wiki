@@ -14,7 +14,7 @@ Pranalee Jadhav (pjadhav5@uncc.edu)
 
 Gautham Bekal
 
-Narahari Battala
+Narahari Battala (nbattala@uncc.edu)
 
 ## Website:
 
@@ -27,7 +27,7 @@ Narahari Battala
 **Important Links:**
 Mobile App Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov)
 
-[Web Application Screencast](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov)
+Web Application Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov)
 
 Web Api code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_HospitalSurveyV3)
 
