@@ -38,6 +38,7 @@ Mobile App code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree
 Postman Collection :[Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Advaced%20MAD%20HospitalSurveyApp.postman_collection.json)
 
 API DESCRIPTION FOR APP
+API DESCRIPTION FOR APP
 Description: API logs the admin to the system
 Admin Login:
 admin
