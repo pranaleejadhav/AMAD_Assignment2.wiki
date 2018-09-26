@@ -25,7 +25,7 @@ Narahari Battala (nbattala@uncc.edu)
   * Admin see the responses of patient and score them using Survey scoring scale.
 
 **Important Links:**
-Mobile App Screencast : 
+Mobile App Screencast : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov
 
 Web Application Screencast :"Link":https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov
 
@@ -35,12 +35,11 @@ Web Portal code : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/tree
 
 Mobile App code : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_Assignment2
 
-Postman Collection :[Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Advaced%20MAD%20HospitalSurveyApp.postman_collection.json)
+Postman Collection :"Link":https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Advaced%20MAD%20HospitalSurveyApp.postman_collection.json
 
 
 
-              //API DESCRIPTION FOR APP
-API DESCRIPTION FOR APP
+//API DESCRIPTION FOR APP
 Description: API logs the admin to the system
 Admin Login:
 admin
