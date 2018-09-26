@@ -26,7 +26,7 @@ Narahari Battala (nbattala@uncc.edu)
 
 **Important Links:**
 
-Website Url:
+Admin Website Url:
 
 Mobile App Screencast : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov
 
