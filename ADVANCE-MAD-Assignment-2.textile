@@ -25,15 +25,15 @@ Narahari Battala (nbattala@uncc.edu)
   * Admin see the responses of patient and score them using Survey scoring scale.
 
 **Important Links:**
-Mobile App Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/mobileapp_screencast.mov)
+Mobile App Screencast : 
 
-Web Application Screencast : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov)
+Web Application Screencast :"Link":https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Admin%20Web%20Application%20Screen%20cast.mov
 
 Web Api code :"Link":https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AdminWeb
 
-Web Portal code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/Admin%20Web%20Part)
+Web Portal code : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AdminWeb
 
-Mobile App code : [Link](https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_Assignment2) 
+Mobile App code : "Link":https://github.com/pranaleejadhav/AMAD_Assignment2/tree/master/AMAD_Assignment2
 
 Postman Collection :[Link](https://github.com/pranaleejadhav/AMAD_Assignment2/blob/master/Advaced%20MAD%20HospitalSurveyApp.postman_collection.json)
 
